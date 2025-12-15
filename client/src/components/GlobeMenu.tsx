@@ -173,7 +173,7 @@ export function GlobeMenu() {
                     <button
                       className={cn(
                         "rounded-full bg-gradient-to-br from-yellow-400 to-yellow-600 border-2 border-yellow-200 shadow-[0_0_15px_rgba(250,204,21,0.4)] hover:shadow-[0_0_30px_rgba(250,204,21,0.7)] hover:border-white transition-all duration-300 flex items-center justify-center z-20 cursor-pointer",
-                        isButton8 ? "w-28 h-28" : "w-20 h-20 md:w-24 md:h-24"
+                        isButton8 ? "w-28 h-28" : "w-[60px] h-[60px] md:w-[72px] md:h-[72px]"
                       )}
                     >
                       {/* Text removed */}
@@ -183,7 +183,7 @@ export function GlobeMenu() {
                    <button
                     className={cn(
                       "rounded-full bg-gradient-to-br from-red-500 to-red-600 border-2 border-red-400 shadow-[0_0_20px_rgba(255,0,0,0.6)] hover:shadow-[0_0_40px_rgba(255,50,50,0.8)] hover:border-white transition-all duration-300 flex items-center justify-center z-20",
-                      isButton8 ? "w-28 h-28" : "w-20 h-20 md:w-24 md:h-24"
+                      isButton8 ? "w-28 h-28" : "w-[60px] h-[60px] md:w-[72px] md:h-[72px]"
                     )}
                   >
                     {/* Text removed */}
@@ -193,7 +193,7 @@ export function GlobeMenu() {
                     <button
                       className={cn(
                         "rounded-full bg-gradient-to-br from-cyan-500 to-blue-600 border-2 border-cyan-400 shadow-[0_0_20px_rgba(6,182,212,0.6)] hover:shadow-[0_0_40px_rgba(6,182,212,0.8)] hover:border-white transition-all duration-300 flex items-center justify-center z-20 cursor-pointer",
-                        isButton8 ? "w-28 h-28" : "w-20 h-20 md:w-24 md:h-24"
+                        isButton8 ? "w-28 h-28" : "w-[60px] h-[60px] md:w-[72px] md:h-[72px]"
                       )}
                     >
                       {/* Text removed */}
@@ -203,8 +203,8 @@ export function GlobeMenu() {
                   <button
                     className={cn(
                       "rounded-full bg-gradient-to-br from-gray-800 to-black border-2 border-gray-600 shadow-[0_0_15px_rgba(255,255,255,0.1)] hover:shadow-[0_0_25px_rgba(50,150,255,0.5)] hover:border-blue-400 transition-all duration-300 flex items-center justify-center text-white font-montserrat font-bold tracking-wider z-20",
-                      isButton8 ? "w-28 h-28 text-base" : "w-20 h-20 md:w-24 md:h-24 text-xs md:text-sm",
-                      btnNum <= 5 && "text-[10px] md:text-xs leading-tight text-center px-2"
+                      isButton8 ? "w-28 h-28 text-base" : "w-[60px] h-[60px] md:w-[72px] md:h-[72px] text-xs md:text-sm",
+                      btnNum <= 5 && "text-[8px] md:text-[10px] leading-tight text-center px-1"
                     )}
                   >
                     {btnNum <= 5 ? "Coming Soon" : `Button ${btnNum.toString().padStart(2, '0')}`}
