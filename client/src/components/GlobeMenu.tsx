@@ -143,7 +143,7 @@ export function GlobeMenu() {
                   </div>
                 )}
 
-                {/* Button 8 Label */}
+                {/* Button 8 Label - Top */}
                 {btnNum === 8 && (
                   <div className="absolute -top-16 left-1/2 -translate-x-1/2 w-72 text-center pointer-events-none z-30">
                     <span className="text-blue-300 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(147,197,253,0.8)] uppercase whitespace-nowrap block mb-1">
@@ -153,6 +153,18 @@ export function GlobeMenu() {
                       Individuals
                     </span>
                     <div className="w-[1px] h-4 bg-blue-400/50 mx-auto mt-1" />
+                  </div>
+                )}
+
+                {/* Button 8 Label - Right Side */}
+                {btnNum === 8 && (
+                  <div className="absolute left-full top-1/2 -translate-y-1/2 ml-6 w-64 text-left pointer-events-none z-30">
+                    <span className="text-white font-black text-sm md:text-base tracking-[0.15em] drop-shadow-[0_0_10px_rgba(255,255,255,0.8)] uppercase whitespace-nowrap block">
+                      Stand with us
+                    </span>
+                    <span className="text-cyan-300 font-black text-sm md:text-base tracking-[0.15em] drop-shadow-[0_0_10px_rgba(34,211,238,0.8)] uppercase whitespace-nowrap block">
+                      Be a globe changer
+                    </span>
                   </div>
                 )}
 
@@ -180,11 +192,11 @@ export function GlobeMenu() {
                   <Link href="/directory">
                     <button
                       className={cn(
-                        "rounded-full bg-gradient-to-br from-gray-800 to-black border-2 border-gray-600 shadow-[0_0_15px_rgba(255,255,255,0.1)] hover:shadow-[0_0_25px_rgba(50,150,255,0.5)] hover:border-blue-400 transition-all duration-300 flex items-center justify-center text-white font-montserrat font-bold tracking-wider z-20 cursor-pointer",
-                        isButton8 ? "w-28 h-28 text-base" : "w-20 h-20 md:w-24 md:h-24 text-xs md:text-sm"
+                        "rounded-full bg-gradient-to-br from-cyan-500 to-blue-600 border-2 border-cyan-400 shadow-[0_0_20px_rgba(6,182,212,0.6)] hover:shadow-[0_0_40px_rgba(6,182,212,0.8)] hover:border-white transition-all duration-300 flex items-center justify-center z-20 cursor-pointer",
+                        isButton8 ? "w-28 h-28" : "w-20 h-20 md:w-24 md:h-24"
                       )}
                     >
-                      Button {btnNum.toString().padStart(2, '0')}
+                      {/* Text removed */}
                     </button>
                   </Link>
                 ) : (
