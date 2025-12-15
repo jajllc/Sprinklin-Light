@@ -1,0 +1,106 @@
+import { motion } from "framer-motion";
+import spinningWorldGif from "@assets/spinningworld_1765770008735.gif";
+import smileBoxImage from "@assets/SmileBoxImage_1765770008734.png";
+import plantButtonImage from "@assets/PlantButton_1765770008734.jpeg";
+import { cn } from "@/lib/utils";
+
+export function GlobeMenu() {
+  const buttons = Array.from({ length: 8 }, (_, i) => i + 1);
+
+  // Calculate positions for buttons in an arc from 10 o'clock to 2 o'clock (counter-clockwise on clock face)
+  // CSS Angles (0 = Right/3pm, 90 = Down/6pm):
+  // 10 o'clock = 210 degrees (Top Left)
+  // 2 o'clock = -30 degrees (Top Right)
+  // Path: 210 -> 180 (9pm) -> 90 (6pm) -> 0 (3pm) -> -30 (2pm)
+  // This traces the bottom arc.
+
+  const getPosition = (index: number) => {
+    const startAngle = 210; // 10 o'clock
+    const endAngle = -30;   // 2 o'clock
+    const step = (endAngle - startAngle) / (buttons.length - 1);
+    const angle = startAngle + (index * step);
+    
+    // Convert to radians
+    const rad = (angle * Math.PI) / 180;
+    
+    // Radius of the orbit
+    const radius = 320; // Increased radius for better spacing
+    
+    // Center is 0,0
+    // CSS Coordinates: X is Right, Y is Down.
+    // Math: x = cos(theta), y = sin(theta) matches CSS direction if 0 is Right and 90 is Down.
+    // (Because sin(90) = 1, which is Down in CSS).
+    const x = Math.cos(rad) * radius;
+    const y = Math.sin(rad) * radius; 
+    
+    return { x, y };
+  };
+
+  return (
+    <div className="relative w-full h-[800px] flex items-center justify-center overflow-hidden">
+      {/* Globe Container */}
+      <div className="relative z-10 w-[350px] h-[350px] md:w-[450px] md:h-[450px] rounded-full shadow-[0_0_100px_rgba(50,100,255,0.2)]">
+        <img 
+          src={spinningWorldGif} 
+          alt="Spinning World" 
+          className="w-full h-full object-contain rounded-full opacity-90 hover:opacity-100 transition-opacity duration-500"
+        />
+      </div>
+
+      {/* Orbit Rings (Decorative) */}
+      <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <div className="w-[650px] h-[650px] rounded-full border border-blue-500/10 animate-[spin_60s_linear_infinite]" />
+        <div className="w-[800px] h-[800px] rounded-full border border-purple-500/10 animate-[spin_40s_linear_infinite_reverse]" />
+      </div>
+
+      {/* Buttons */}
+      <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+        {buttons.map((btnNum, index) => {
+          const { x, y } = getPosition(index);
+          const isButton8 = btnNum === 8;
+          
+          return (
+            <motion.div
+              key={btnNum}
+              className="absolute pointer-events-auto"
+              style={{ x, y }}
+              initial={{ opacity: 0, scale: 0 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ delay: index * 0.1, type: "spring" }}
+            >
+              <div className="relative group">
+                <button
+                  className={cn(
+                    "rounded-full bg-gradient-to-br from-gray-800 to-black border-2 border-gray-600 shadow-[0_0_15px_rgba(255,255,255,0.1)] hover:shadow-[0_0_25px_rgba(50,150,255,0.5)] hover:border-blue-400 transition-all duration-300 flex items-center justify-center text-white font-montserrat font-bold tracking-wider z-20",
+                    isButton8 ? "w-28 h-28 text-base" : "w-20 h-20 md:w-24 md:h-24 text-xs md:text-sm"
+                  )}
+                >
+                  Button {btnNum.toString().padStart(2, '0')}
+                </button>
+
+                {/* Connectors to globe (optional visual flair) */}
+                <svg className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] -z-10 pointer-events-none opacity-0 group-hover:opacity-30 transition-opacity">
+                  <line x1="200" y1="200" x2={200 - x} y2={200 - y} stroke="cyan" strokeWidth="1" />
+                </svg>
+
+                {/* Button 06 Decoration: SmileBox */}
+                {btnNum === 6 && (
+                  <div className="absolute -bottom-6 -right-6 w-20 h-20 animate-bounce-slow z-30">
+                     <img src={smileBoxImage} alt="Smile Box" className="w-full h-full object-contain drop-shadow-lg" />
+                  </div>
+                )}
+
+                {/* Button 07 Decoration: Plant */}
+                {btnNum === 7 && (
+                  <div className="absolute -bottom-8 -right-8 w-24 h-24 hover:scale-110 transition-transform origin-top-left z-30">
+                     <img src={plantButtonImage} alt="Plant" className="w-full h-full object-contain drop-shadow-lg" />
+                  </div>
+                )}
+              </div>
+            </motion.div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
