@@ -133,17 +133,36 @@ export function GlobeMenu() {
                   </div>
                 )}
 
+                {/* Button 7 Label */}
+                {btnNum === 7 && (
+                  <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-64 text-center pointer-events-none z-30">
+                    <span className="text-green-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(74,222,128,0.8)] uppercase whitespace-nowrap">
+                      OPERATION PROPAGATING SMILES
+                    </span>
+                    <div className="w-[1px] h-4 bg-green-500/50 mx-auto mt-1" />
+                  </div>
+                )}
+
                 {btnNum === 6 ? (
                   <Link href="/smile-box">
                     <button
                       className={cn(
-                        "rounded-full bg-gradient-to-br from-red-500 to-red-700 border-2 border-red-400 shadow-[0_0_15px_rgba(255,0,0,0.3)] hover:shadow-[0_0_30px_rgba(255,50,50,0.6)] hover:border-white transition-all duration-300 flex items-center justify-center z-20 cursor-pointer",
+                        "rounded-full bg-gradient-to-br from-yellow-400 to-yellow-600 border-2 border-yellow-200 shadow-[0_0_15px_rgba(250,204,21,0.4)] hover:shadow-[0_0_30px_rgba(250,204,21,0.7)] hover:border-white transition-all duration-300 flex items-center justify-center z-20 cursor-pointer",
                         isButton8 ? "w-28 h-28" : "w-20 h-20 md:w-24 md:h-24"
                       )}
                     >
                       {/* Text removed */}
                     </button>
                   </Link>
+                ) : btnNum === 7 ? (
+                   <button
+                    className={cn(
+                      "rounded-full bg-gradient-to-br from-green-500 to-green-700 border-2 border-green-400 shadow-[0_0_15px_rgba(34,197,94,0.3)] hover:shadow-[0_0_30px_rgba(34,197,94,0.6)] hover:border-white transition-all duration-300 flex items-center justify-center z-20",
+                      isButton8 ? "w-28 h-28" : "w-20 h-20 md:w-24 md:h-24"
+                    )}
+                  >
+                    {/* Text removed */}
+                  </button>
                 ) : btnNum === 8 ? (
                   <Link href="/directory">
                     <button
