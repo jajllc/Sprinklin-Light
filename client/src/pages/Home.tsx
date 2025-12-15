@@ -16,7 +16,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/80" />
 
         {/* Banner Text Content */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center pt-4 z-10">
+        <div className="absolute top-12 left-0 right-0 flex flex-col items-center z-10">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-[0.2em] text-white drop-shadow-lg text-center mb-2">
             SPRINKLIN' LIGHT
           </h1>
