@@ -81,6 +81,17 @@ export function GlobeMenu() {
                       Button {btnNum.toString().padStart(2, '0')}
                     </button>
                   </Link>
+                ) : btnNum === 8 ? (
+                  <Link href="/directory">
+                    <button
+                      className={cn(
+                        "rounded-full bg-gradient-to-br from-gray-800 to-black border-2 border-gray-600 shadow-[0_0_15px_rgba(255,255,255,0.1)] hover:shadow-[0_0_25px_rgba(50,150,255,0.5)] hover:border-blue-400 transition-all duration-300 flex items-center justify-center text-white font-montserrat font-bold tracking-wider z-20 cursor-pointer",
+                        isButton8 ? "w-28 h-28 text-base" : "w-20 h-20 md:w-24 md:h-24 text-xs md:text-sm"
+                      )}
+                    >
+                      Button {btnNum.toString().padStart(2, '0')}
+                    </button>
+                  </Link>
                 ) : (
                   <button
                     className={cn(
