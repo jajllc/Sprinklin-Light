@@ -100,6 +100,19 @@ export function GlobeMenu() {
                   </div>
                 )}
 
+                {/* Button 4 Label */}
+                {btnNum === 4 && (
+                  <div className="absolute -top-16 left-1/2 -translate-x-1/2 w-64 text-center pointer-events-none z-30 flex flex-col items-center">
+                    <span className="text-purple-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(192,132,252,0.8)] uppercase whitespace-nowrap mb-1">
+                      EDUCATION
+                    </span>
+                    <span className="text-white/80 font-light text-[8px] md:text-[10px] tracking-[0.1em] drop-shadow-[0_0_4px_rgba(255,255,255,0.5)] uppercase whitespace-nowrap">
+                      "CELEBRATING LEARNING DIFFERENCES"
+                    </span>
+                    <div className="w-[1px] h-4 bg-purple-500/50 mx-auto mt-1" />
+                  </div>
+                )}
+
                 {btnNum === 6 ? (
                   <Link href="/smile-box">
                     <button
