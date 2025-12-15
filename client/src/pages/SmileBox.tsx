@@ -3,8 +3,13 @@ import { Link } from "wouter";
 import smileBoxImage from "@assets/SmileBoxImage_1765770008734.png";
 import { cn } from "@/lib/utils";
 import { Gift, Heart, Calendar, HelpCircle, ArrowLeft } from "lucide-react";
+import { useEffect } from "react";
 
 export default function SmileBox() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="min-h-screen bg-[#050510] text-white font-montserrat overflow-x-hidden relative">
       {/* Background Particles/Glows */}
