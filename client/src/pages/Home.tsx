@@ -6,8 +6,8 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-black text-white font-montserrat overflow-x-hidden">
       
-      {/* Top Banner Area (25% height - approx 25vh) */}
-      <div className="relative h-[25vh] w-full bg-black overflow-hidden border-b border-white/10">
+      {/* Top Banner Area (40% height - approx 40vh) */}
+      <div className="relative h-[40vh] w-full bg-black overflow-hidden border-b border-white/10">
         {/* Background Image */}
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-60"
