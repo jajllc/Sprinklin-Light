@@ -218,14 +218,14 @@ export function GlobeMenu() {
 
                 {/* Button 06 Decoration: SmileBox */}
                 {btnNum === 6 && (
-                  <div className="absolute -bottom-6 -right-6 w-20 h-20 animate-bounce-slow z-30">
+                  <div className="absolute -bottom-16 -right-16 w-20 h-20 animate-bounce-slow z-30">
                      <img src={smileBoxImage} alt="Smile Box" className="w-full h-full object-contain drop-shadow-lg" />
                   </div>
                 )}
 
                 {/* Button 07 Decoration: Plant */}
                 {btnNum === 7 && (
-                  <div className="absolute -bottom-8 -right-8 w-24 h-24 hover:scale-110 transition-transform origin-top-left z-30">
+                  <div className="absolute -bottom-20 -right-20 w-24 h-24 hover:scale-110 transition-transform origin-top-left z-30">
                      <img src={plantButtonImage} alt="Plant" className="w-full h-full object-contain drop-shadow-lg" />
                   </div>
                 )}
