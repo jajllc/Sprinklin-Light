@@ -90,6 +90,16 @@ export function GlobeMenu() {
                   </div>
                 )}
 
+                {/* Button 3 Label */}
+                {btnNum === 3 && (
+                  <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-48 text-center pointer-events-none z-30">
+                    <span className="text-yellow-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(250,204,21,0.8)] uppercase whitespace-nowrap">
+                      SPRINKLIN' LIGHT EKKLASIA
+                    </span>
+                    <div className="w-[1px] h-4 bg-yellow-500/50 mx-auto mt-1" />
+                  </div>
+                )}
+
                 {btnNum === 6 ? (
                   <Link href="/smile-box">
                     <button
