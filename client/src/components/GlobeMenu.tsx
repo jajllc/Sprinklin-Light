@@ -157,7 +157,7 @@ export function GlobeMenu() {
                 ) : btnNum === 7 ? (
                    <button
                     className={cn(
-                      "rounded-full bg-gradient-to-br from-green-500 to-green-700 border-2 border-green-400 shadow-[0_0_15px_rgba(34,197,94,0.3)] hover:shadow-[0_0_30px_rgba(34,197,94,0.6)] hover:border-white transition-all duration-300 flex items-center justify-center z-20",
+                      "rounded-full bg-gradient-to-br from-red-500 to-red-600 border-2 border-red-400 shadow-[0_0_20px_rgba(255,0,0,0.6)] hover:shadow-[0_0_40px_rgba(255,50,50,0.8)] hover:border-white transition-all duration-300 flex items-center justify-center z-20",
                       isButton8 ? "w-28 h-28" : "w-20 h-20 md:w-24 md:h-24"
                     )}
                   >
