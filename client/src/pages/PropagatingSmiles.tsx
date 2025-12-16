@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-import plantButtonImage from "@assets/PlantButton_1765770008734.jpeg"; // Reusing placeholder for now
+import plantButtonImage from "@/assets/PlantButton.jpeg";
 import { cn } from "@/lib/utils";
 import { ArrowLeft, Sprout, Heart, Users } from "lucide-react";
 import { PhotoGallery } from "@/components/PhotoGallery";

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-import smileBoxImage from "@assets/SmileBoxImage_1765770008734.png";
+import smileBoxImage from "@/assets/SmileBoxImage.png";
 import { cn } from "@/lib/utils";
 import { Gift, Heart, Calendar, HelpCircle, ArrowLeft } from "lucide-react";
 import { useEffect } from "react";

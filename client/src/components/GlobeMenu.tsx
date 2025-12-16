@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
-import spinningWorldGif from "@assets/spinningworld_1765770008735.gif";
-import smileBoxImage from "@assets/SmileBoxImage_1765770008734.png";
-import plantButtonImage from "@assets/PlantButton_1765770008734.jpeg";
+import spinningWorldGif from "@/assets/spinningworld.gif";
+import smileBoxImage from "@/assets/SmileBoxImage.png";
+import plantButtonImage from "@/assets/PlantButton.jpeg";
 import { cn } from "@/lib/utils";
 import { Link } from "wouter";
 

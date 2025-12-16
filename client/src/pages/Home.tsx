@@ -1,6 +1,6 @@
 import { QuoteMonitor } from "@/components/QuoteMonitor";
 import { GlobeMenu } from "@/components/GlobeMenu";
-import bannerImage from "@assets/HomeBanner_1765770008733.png";
+import bannerImage from "@/assets/HomeBanner.png";
 
 export default function Home() {
   return (
