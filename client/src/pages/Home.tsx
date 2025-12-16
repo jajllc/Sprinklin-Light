@@ -16,21 +16,21 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/80" />
 
         {/* Banner Text Content */}
-        <div className="absolute top-12 left-0 right-0 flex flex-col items-center z-10">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-[0.2em] text-white drop-shadow-lg text-center mb-2">
+        <div className="absolute top-[8%] left-0 right-0 flex flex-col items-center z-10 w-full px-4">
+          <h1 className="font-bold tracking-[0.2em] text-white drop-shadow-lg text-center mb-2 leading-tight w-full" style={{ fontSize: "clamp(2rem, 8vw, 9rem)" }}>
             SPRINKLIN' LIGHT
           </h1>
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-light tracking-[0.5em] text-blue-100/80 drop-shadow-md text-center">
+          <h2 className="font-light tracking-[0.5em] text-blue-100/80 drop-shadow-md text-center leading-tight w-full" style={{ fontSize: "clamp(1rem, 4vw, 5rem)" }}>
             WORLDWIDE
           </h2>
         </div>
 
         {/* 75% Down Text */}
-        <div className="absolute top-[75%] left-0 right-0 text-center z-20">
-          <p className="font-playfair text-3xl md:text-4xl italic text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+        <div className="absolute top-[75%] left-0 right-0 text-center z-20 w-full px-4">
+          <p className="font-playfair italic text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] leading-tight" style={{ fontSize: "clamp(1.5rem, 4vw, 4rem)" }}>
             Spread Kindness
           </p>
-          <p className="font-montserrat text-lg md:text-xl font-light tracking-widest text-blue-200 mt-1 uppercase">
+          <p className="font-montserrat font-light tracking-widest text-blue-200 mt-1 uppercase leading-tight" style={{ fontSize: "clamp(0.8rem, 2vw, 2rem)" }}>
             Everywhere
           </p>
         </div>
