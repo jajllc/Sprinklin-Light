@@ -7,12 +7,14 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import SmileBox from "@/pages/SmileBox";
 import Directory from "@/pages/Directory";
+import PropagatingSmiles from "@/pages/PropagatingSmiles";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/smile-box" component={SmileBox} />
+      <Route path="/propagating-smiles" component={PropagatingSmiles} />
       <Route path="/directory" component={Directory} />
       <Route component={NotFound} />
     </Switch>

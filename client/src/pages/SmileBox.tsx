@@ -4,6 +4,7 @@ import smileBoxImage from "@assets/SmileBoxImage_1765770008734.png";
 import { cn } from "@/lib/utils";
 import { Gift, Heart, Calendar, HelpCircle, ArrowLeft } from "lucide-react";
 import { useEffect } from "react";
+import { PhotoGallery } from "@/components/PhotoGallery";
 
 export default function SmileBox() {
   useEffect(() => {
@@ -58,7 +59,7 @@ export default function SmileBox() {
 
       {/* Main Grid Content */}
       <main className="max-w-7xl mx-auto px-4 pb-20 relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 mb-16">
           
           {/* Card 1: Our Story - Cyan/Pink/Red Glow */}
           <motion.div 
@@ -219,6 +220,11 @@ export default function SmileBox() {
             </div>
           </motion.div>
 
+        </div>
+
+        {/* Gallery Section */}
+        <div className="mt-12 border-t border-blue-500/20 pt-12">
+          <PhotoGallery imageFolder="SmileBoxImages" title="Smile Box Moments" />
         </div>
       </main>
 

@@ -180,14 +180,16 @@ export function GlobeMenu() {
                     </button>
                   </Link>
                 ) : btnNum === 7 ? (
+                  <Link href="/propagating-smiles">
                    <button
                     className={cn(
-                      "rounded-full bg-gradient-to-br from-red-500 to-red-600 border-2 border-red-400 shadow-[0_0_20px_rgba(255,0,0,0.6)] hover:shadow-[0_0_40px_rgba(255,50,50,0.8)] hover:border-white transition-all duration-300 flex items-center justify-center z-20",
+                      "rounded-full bg-gradient-to-br from-red-500 to-red-600 border-2 border-red-400 shadow-[0_0_20px_rgba(255,0,0,0.6)] hover:shadow-[0_0_40px_rgba(255,50,50,0.8)] hover:border-white transition-all duration-300 flex items-center justify-center z-20 cursor-pointer",
                       isButton8 ? "w-28 h-28" : "w-[60px] h-[60px] md:w-[72px] md:h-[72px]"
                     )}
                   >
                     {/* Text removed */}
                   </button>
+                  </Link>
                 ) : btnNum === 8 ? (
                   <Link href="/directory">
                     <button
