@@ -46,7 +46,7 @@ export default function Home() {
             </p>
             
             <div className="pl-6 border-l-2 border-blue-500/50 space-y-2 py-2">
-              <p>We are GLOBE CHANGERS</p>
+              <p>We are GLOBE <b>CHANGE</b>RS</p>
               <p>ONE commUNITY</p>
               <p>UNITED</p>
               <p>Standing Together</p>
