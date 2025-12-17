@@ -5,8 +5,8 @@ import bannerImage from "@/assets/HomeBanner.png";
 export default function Home() {
   return (
     <div className="min-h-screen bg-black text-white font-montserrat overflow-x-hidden">
-      {/* Top Banner Area (40% height - approx 40vh) */}
-      <div className="relative h-[40vh] w-full bg-black overflow-hidden border-b border-white/10">
+      {/* Top Banner Area (30% height - approx 30vh) */}
+      <div className="relative h-[30vh] w-full bg-black overflow-hidden border-b border-white/10">
         {/* Background Image */}
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-60"
@@ -15,21 +15,21 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/80" />
 
         {/* Banner Text Content */}
-        <div className="absolute top-[10%] left-0 right-0 flex flex-col items-center z-10 w-full px-4 sm:px-6">
-          <h2 className="tracking-[0.2em] text-white drop-shadow-lg text-center mb-3 w-full font-medium leading-tight max-w-5xl mx-auto" style={{ fontSize: "clamp(1.5rem, 6vw, 4rem)" }}>
+        <div className="absolute top-[5%] left-0 right-0 flex flex-col items-center z-10 w-full px-4 sm:px-6">
+          <h2 className="tracking-[0.2em] text-white drop-shadow-lg text-center mb-2 w-full font-medium leading-tight max-w-5xl mx-auto" style={{ fontSize: "clamp(1.25rem, 5vw, 3rem)" }}>
             SPRINKLIN' LIGHT
           </h2>
-          <h2 className="font-light tracking-[0.5em] text-blue-100/80 drop-shadow-md text-center leading-tight w-full max-w-5xl mx-auto" style={{ fontSize: "clamp(0.875rem, 3.5vw, 2.5rem)" }}>
+          <h2 className="font-light tracking-[0.5em] text-blue-100/80 drop-shadow-md text-center leading-tight w-full max-w-5xl mx-auto" style={{ fontSize: "clamp(0.75rem, 2.5vw, 1.75rem)" }}>
             WORLDWIDE
           </h2>
         </div>
 
-        {/* 75% Down Text */}
-        <div className="absolute top-[65%] left-0 right-0 text-center z-20 w-full px-4 sm:px-6">
-          <p className="font-playfair italic text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] leading-relaxed max-w-4xl mx-auto" style={{ fontSize: "clamp(1rem, 3.5vw, 2.5rem)" }}>
+        {/* Bottom Banner Text */}
+        <div className="absolute bottom-[8%] left-0 right-0 text-center z-20 w-full px-4 sm:px-6">
+          <p className="font-playfair italic text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] leading-relaxed max-w-4xl mx-auto" style={{ fontSize: "clamp(0.875rem, 3vw, 1.75rem)" }}>
             Spread Kindness
           </p>
-          <p className="font-montserrat font-light tracking-widest text-blue-200 mt-2 uppercase leading-relaxed max-w-4xl mx-auto" style={{ fontSize: "clamp(0.625rem, 1.5vw, 1.25rem)" }}>
+          <p className="font-montserrat font-light tracking-widest text-blue-200 mt-1 uppercase leading-relaxed max-w-4xl mx-auto" style={{ fontSize: "clamp(0.5rem, 1.25vw, 0.9rem)" }}>
             Everywhere
           </p>
         </div>
