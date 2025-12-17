@@ -5,8 +5,8 @@ import bannerImage from "@/assets/HomeBanner.png";
 export default function Home() {
   return (
     <div className="min-h-screen bg-black text-white font-montserrat overflow-x-hidden">
-      {/* Top Banner Area (30% height - approx 30vh) */}
-      <div className="relative h-[30vh] w-full bg-black overflow-hidden border-b border-white/10">
+      {/* Top Banner Area (60% height - approx 60vh) */}
+      <div className="relative h-[60vh] w-full bg-black overflow-hidden border-b border-white/10">
         {/* Background Image */}
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-60"
