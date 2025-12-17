@@ -8,6 +8,7 @@ import Home from "@/pages/Home";
 import SmileBox from "@/pages/SmileBox";
 import Directory from "@/pages/Directory";
 import PropagatingSmiles from "@/pages/PropagatingSmiles";
+import AdminPanel from "@/pages/AdminPanel";
 
 function Router() {
   return (
@@ -16,6 +17,7 @@ function Router() {
       <Route path="/smile-box" component={SmileBox} />
       <Route path="/propagating-smiles" component={PropagatingSmiles} />
       <Route path="/directory" component={Directory} />
+      <Route path="/admin" component={AdminPanel} />
       <Route component={NotFound} />
     </Switch>
   );
