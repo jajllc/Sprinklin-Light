@@ -108,34 +108,37 @@ export function GlobeMenu() {
 
                 {/* Button 4 Label */}
                 {btnNum === 4 && (
-                  <div className="absolute -bottom-16 left-1/2 -translate-x-1/2 w-64 text-center pointer-events-none z-50 flex flex-col items-center">
-                    <div className="w-[1px] h-4 bg-purple-500/50 mx-auto mb-1" />
-                    <span className="text-purple-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(192,132,252,0.8)] uppercase whitespace-nowrap mb-1">
+                  <div className="absolute -top-14 left-1/2 -translate-x-1/2 w-64 text-center pointer-events-none z-50">
+                    <span className="text-purple-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(192,132,252,0.8)] uppercase block mb-1">
                       EDUCATION
                     </span>
-                    <span className="text-white/80 font-light text-[8px] md:text-[10px] tracking-[0.1em] drop-shadow-[0_0_4px_rgba(255,255,255,0.5)] uppercase whitespace-nowrap">
+                    <span className="text-white/80 font-light text-[8px] md:text-[10px] tracking-[0.1em] drop-shadow-[0_0_4px_rgba(255,255,255,0.5)] uppercase block">
                       "CELEBRATING LEARNING DIFFERENCES"
                     </span>
+                    <div className="w-[1px] h-4 bg-purple-500/50 mx-auto mt-1" />
                   </div>
                 )}
 
                 {/* Button 5 Label */}
                 {btnNum === 5 && (
-                  <div className="absolute -bottom-12 left-1/2 -translate-x-1/2 w-48 text-center pointer-events-none z-50">
-                    <div className="w-[1px] h-4 bg-white/50 mx-auto mb-1" />
-                    <span className="text-white font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(255,255,255,0.8)] uppercase whitespace-nowrap">
+                  <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-48 text-center pointer-events-none z-50">
+                    <span className="text-white font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(255,255,255,0.8)] uppercase block">
                       Real Estate
                     </span>
+                    <div className="w-[1px] h-4 bg-white/50 mx-auto mt-1" />
                   </div>
                 )}
 
                 {/* Button 6 Label */}
                 {btnNum === 6 && (
-                  <div className="absolute -bottom-12 left-1/2 -translate-x-1/2 w-48 text-center pointer-events-none z-50">
-                    <div className="w-[1px] h-4 bg-yellow-500/50 mx-auto mb-1" />
-                    <span className="text-yellow-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(250,204,21,0.8)] uppercase whitespace-nowrap">
-                      OPERATION SMILE BOX
+                  <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-56 text-center pointer-events-none z-50">
+                    <span className="text-yellow-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(250,204,21,0.8)] uppercase block">
+                      OPERATION
                     </span>
+                    <span className="text-yellow-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(250,204,21,0.8)] uppercase block">
+                      SMILE BOX
+                    </span>
+                    <div className="w-[1px] h-4 bg-yellow-500/50 mx-auto mt-1" />
                   </div>
                 )}
 
