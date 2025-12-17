@@ -22,6 +22,7 @@ export default function Directory() {
     // Simulate API call
     setTimeout(() => {
       setIsSubmitting(false);
+      window.scrollTo(0, 0);
       toast({
         title: "Success!",
         description: "Information has been added to the directory.",
