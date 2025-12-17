@@ -56,6 +56,38 @@ export default function PropagatingSmiles() {
 
       {/* Main Content */}
       <main className="max-w-7xl mx-auto px-4 pb-20 relative z-10">
+        {/* Origin Story Section */}
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+          className="mb-16 bg-gradient-to-br from-green-900/20 via-black/40 to-emerald-900/20 backdrop-blur-md border border-green-500/30 rounded-2xl p-8 md:p-12"
+        >
+          <div className="max-w-4xl mx-auto">
+            <p className="text-green-300 text-sm md:text-base tracking-widest uppercase font-semibold mb-6">The Story</p>
+            <p className="text-lg md:text-xl text-white/90 leading-relaxed font-light mb-6">
+              August 2025, through our REAL School home academics, <span className="text-green-300 font-semibold">Zoei age 9 years old</span> was learning about "propagating" plants and had the thought and idea. There was birthed <span className="text-green-400 font-bold">"Propagating SMILES"</span>.....
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8 pt-8 border-t border-green-500/20">
+              <div className="text-center">
+                <p className="text-green-300 text-sm uppercase tracking-widest font-semibold mb-3">THE VISION</p>
+                <p className="text-2xl md:text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-lime-400 to-green-400">
+                  ONE PLANT
+                </p>
+              </div>
+              <div className="text-center">
+                <p className="text-green-300 text-sm uppercase tracking-widest font-semibold mb-3">THE IMPACT</p>
+                <p className="text-2xl md:text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-lime-300">
+                  HUNDREDS OF SMILES
+                </p>
+              </div>
+            </div>
+            <p className="text-center text-white/70 text-lg mt-8 leading-relaxed">
+              Giving out hundreds of plants <span className="text-green-300 font-semibold">(SMILES)</span> to hundreds of people!
+            </p>
+          </div>
+        </motion.div>
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
           <div className="bg-black/40 backdrop-blur-md border border-green-500/20 rounded-2xl p-6 text-center hover:border-green-500/50 transition-colors">
             <Sprout className="w-12 h-12 text-green-400 mx-auto mb-4" />
