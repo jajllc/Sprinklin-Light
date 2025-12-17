@@ -82,7 +82,7 @@ export function GlobeMenu() {
 
                 {/* Button 2 Label */}
                 {btnNum === 2 && (
-                  <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-48 text-center pointer-events-none z-30">
+                  <div className="absolute -top-16 -left-12 w-48 text-center pointer-events-none z-30">
                     <span className="text-red-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(248,113,113,0.8)] uppercase whitespace-nowrap">
                       PARENTAL JUSTICE REFORM
                     </span>
