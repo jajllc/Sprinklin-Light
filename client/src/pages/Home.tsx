@@ -46,10 +46,10 @@ export default function Home() {
             </p>
             
             <div className="pl-6 border-l-2 border-blue-500/50 space-y-2 py-2">
-              <p className="text-white font-semibold tracking-wide">We are GLOBE CHANGERS ONE community.</p>
-              <p className="text-blue-200 tracking-wider">STANDING TOGETHER</p>
-              <p className="text-white font-bold text-xl">SPRINKLIN LIGHT & JESUS</p>
-              <p className="text-gray-300 italic">within the hurting world around us."</p>
+              <p>We are GLOBE CHANGERS ONE community.</p>
+              <p>STANDING TOGETHER</p>
+              <p>SPRINKLIN LIGHT & JESUS</p>
+              <p>within the hurting world around us."</p>
             </div>
 
           </div>
