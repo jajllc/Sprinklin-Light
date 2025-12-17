@@ -76,7 +76,7 @@ export default function PropagatingSmiles() {
 
         {/* Gallery Section */}
         <div className="mt-12 border-t border-green-500/20 pt-12">
-          <PhotoGallery imageFolder="PropagateImages" title="Community Garden Gallery" />
+          <PhotoGallery imageFolder="PropagatingSmilesImages" title="Community Garden Gallery" />
         </div>
       </main>
     </div>
