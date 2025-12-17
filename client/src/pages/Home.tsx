@@ -69,8 +69,14 @@ export default function Home() {
         
         <GlobeMenu />
         
-        <div className="absolute bottom-8 w-full text-center text-gray-500 text-xs tracking-widest uppercase">
-          Sprinklin' Light Worldwide © 2025
+        <div className="absolute bottom-8 w-full text-center">
+          <button 
+            onClick={() => window.location.href = '/api/login'}
+            className="text-gray-500 text-xs tracking-widest uppercase hover:text-gray-300 transition-colors cursor-pointer"
+            data-testid="footer-admin-link"
+          >
+            Sprinklin' Light Worldwide © 2025
+          </button>
         </div>
       </div>
     </div>
