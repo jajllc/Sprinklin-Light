@@ -5,7 +5,6 @@ import bannerImage from "@/assets/HomeBanner.png";
 export default function Home() {
   return (
     <div className="min-h-screen bg-black text-white font-montserrat overflow-x-hidden">
-      
       {/* Top Banner Area (40% height - approx 40vh) */}
       <div className="relative h-[40vh] w-full bg-black overflow-hidden border-b border-white/10">
         {/* Background Image */}
@@ -17,9 +16,9 @@ export default function Home() {
 
         {/* Banner Text Content */}
         <div className="absolute top-[8%] left-0 right-0 flex flex-col items-center z-10 w-full px-4">
-          <h1 className="font-bold tracking-[0.2em] text-white drop-shadow-lg text-center mb-2 leading-tight w-full" style={{ fontSize: "clamp(2rem, 8vw, 9rem)" }}>
+          <h2 className="font-bold tracking-[0.2em] text-white drop-shadow-lg text-center mb-2 w-full text-[30px]" style={{ fontSize: "clamp(2rem, 8vw, 9rem)" }}>
             SPRINKLIN' LIGHT
-          </h1>
+          </h2>
           <h2 className="font-light tracking-[0.5em] text-blue-100/80 drop-shadow-md text-center leading-tight w-full" style={{ fontSize: "clamp(1rem, 4vw, 5rem)" }}>
             WORLDWIDE
           </h2>
@@ -35,7 +34,6 @@ export default function Home() {
           </p>
         </div>
       </div>
-
       {/* Main Content Area */}
       <div className="relative w-full max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
         
@@ -61,7 +59,6 @@ export default function Home() {
           <QuoteMonitor />
         </div>
       </div>
-
       {/* Bottom Area: Globe & Buttons */}
       <div className="relative w-full min-h-[800px] mt-12 bg-radial-gradient from-gray-900 to-black overflow-hidden">
         {/* Background glow for the globe area */}
@@ -73,7 +70,6 @@ export default function Home() {
           Sprinklin' Light Worldwide © 2025
         </div>
       </div>
-
     </div>
   );
 }
