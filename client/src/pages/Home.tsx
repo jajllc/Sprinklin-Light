@@ -16,7 +16,7 @@ export default function Home() {
 
         {/* Banner Text Content */}
         <div className="absolute top-[8%] left-0 right-0 flex flex-col items-center z-10 w-full px-4">
-          <h2 className="font-bold tracking-[0.2em] text-white drop-shadow-lg text-center mb-2 w-full text-[30px]" style={{ fontSize: "clamp(2rem, 8vw, 9rem)" }}>
+          <h2 className="tracking-[0.2em] text-white drop-shadow-lg text-center mb-2 w-full text-[30px] font-medium" style={{ fontSize: "clamp(2rem, 8vw, 9rem)" }}>
             SPRINKLIN' LIGHT
           </h2>
           <h2 className="font-light tracking-[0.5em] text-blue-100/80 drop-shadow-md text-center leading-tight w-full" style={{ fontSize: "clamp(1rem, 4vw, 5rem)" }}>
