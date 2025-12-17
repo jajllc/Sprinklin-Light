@@ -8,19 +8,42 @@ interface PhotoGalleryProps {
   title?: string;
 }
 
+// Map of actual image files per folder with mixed formats (JPG, PNG, HEIC)
+const IMAGE_MANIFEST: Record<string, string[]> = {
+  SmileBoxImages: [
+    'image-1.jpg',
+    'image-2.jpg',
+    'image-3.jpg',
+    'image-4.jpg',
+    'image-5.jpg',
+    'image-6.jpg',
+    'image-7.jpg',
+    'image-8.jpg',
+    'image-9.jpg',
+    'image-10.jpg',
+    'image-11.png',
+    'image-12.png',
+    'image-13.png',
+    'image-14.png',
+  ],
+  PropagateImages: [],
+};
+
 export function PhotoGallery({ imageFolder, title = "Photo Gallery" }: PhotoGalleryProps) {
   const [images, setImages] = useState<string[]>([]);
   const [page, setPage] = useState(0);
   const IMAGES_PER_PAGE = 10;
   
   useEffect(() => {
-    // Generate placeholder images if no images are present
-    // In a real scenario, this would be replaced by actual file paths or API calls
-    // For now, we simulate 30 images
-    const mockImages = Array.from({ length: 30 }, (_, i) => 
-      `/src/assets/${imageFolder}/image-${i + 1}.jpg`
+    // Get actual image files from manifest for the specified folder
+    const folderImages = IMAGE_MANIFEST[imageFolder as keyof typeof IMAGE_MANIFEST] || [];
+    
+    // Build full paths for each image
+    const imagePaths = folderImages.map(filename => 
+      `/src/assets/${imageFolder}/${filename}`
     );
-    setImages(mockImages);
+    
+    setImages(imagePaths);
   }, [imageFolder]);
 
   const currentImages = images.slice(page * IMAGES_PER_PAGE, (page + 1) * IMAGES_PER_PAGE);
