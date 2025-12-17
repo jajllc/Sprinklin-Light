@@ -145,13 +145,13 @@ export function GlobeMenu() {
                 {/* Button 7 Label */}
                 {btnNum === 7 && (
                   <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-64 text-center pointer-events-none z-30">
-                    <span className="text-orange-500 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(249,115,22,0.8)] uppercase block">
+                    <span className="text-lime-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(163,230,53,0.8)] uppercase block">
                       OPERATION
                     </span>
-                    <span className="text-orange-500 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(249,115,22,0.8)] uppercase block">
+                    <span className="text-lime-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(163,230,53,0.8)] uppercase block">
                       PROPAGATING SMILES
                     </span>
-                    <div className="w-[1px] h-4 bg-orange-500/50 mx-auto mt-1" />
+                    <div className="w-[1px] h-4 bg-lime-400/50 mx-auto mt-1" />
                   </div>
                 )}
 
@@ -195,7 +195,7 @@ export function GlobeMenu() {
                   <Link href="/propagating-smiles">
                    <button
                     className={cn(
-                      "rounded-full bg-gradient-to-br from-red-500 to-red-600 border-2 border-red-400 shadow-[0_0_20px_rgba(255,0,0,0.6)] hover:shadow-[0_0_40px_rgba(255,50,50,0.8)] hover:border-white transition-all duration-300 flex items-center justify-center z-20 cursor-pointer",
+                      "rounded-full bg-gradient-to-br from-lime-400 to-lime-500 border-2 border-lime-300 shadow-[0_0_20px_rgba(163,230,53,0.6)] hover:shadow-[0_0_40px_rgba(163,230,53,0.8)] hover:border-white transition-all duration-300 flex items-center justify-center z-20 cursor-pointer",
                       isButton8 ? "w-28 h-28" : "w-[60px] h-[60px] md:w-[72px] md:h-[72px]"
                     )}
                   >
