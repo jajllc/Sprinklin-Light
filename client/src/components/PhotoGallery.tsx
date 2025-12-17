@@ -85,7 +85,7 @@ export function PhotoGallery({ imageFolder, title = "Photo Gallery" }: PhotoGall
     
     // Build full paths for each image
     const imagePaths = folderImages.map(filename => 
-      `/src/assets/${imageFolder}/${filename}`
+      `/assets/${imageFolder}/${filename}`
     );
     
     setImages(imagePaths);
