@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowLeft, User, Building2, Send, CheckCircle2 } from "lucide-react";
@@ -10,17 +10,34 @@ type FormType = "personal" | "company";
 export default function Directory() {
   const [formType, setFormType] = useState<FormType>("personal");
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const formRef = useRef<HTMLFormElement>(null);
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
     
-    // Simulate API call
-    setTimeout(() => {
+    try {
+      const formData = new FormData(e.currentTarget);
+      const data: any = {
+        type: formType,
+      };
+
+      formData.forEach((value, key) => {
+        data[key] = value;
+      });
+
+      const response = await fetch("/api/registrations", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+
+      if (!response.ok) throw new Error("Failed to submit");
+
       setIsSubmitting(false);
       window.scrollTo(0, 0);
       toast({
@@ -28,7 +45,16 @@ export default function Directory() {
         description: "Information has been added to the directory.",
         variant: "default",
       });
-    }, 1500);
+      
+      formRef.current?.reset();
+    } catch (error) {
+      setIsSubmitting(false);
+      toast({
+        title: "Error",
+        description: "Failed to submit registration. Please try again.",
+        variant: "destructive",
+      });
+    }
   };
 
   return (
@@ -113,7 +139,7 @@ export default function Directory() {
             formType === "personal" ? "from-cyan-500 to-blue-500" : "from-purple-500 to-pink-500"
           )} />
           
-          <form onSubmit={handleSubmit} className="space-y-6">
+          <form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
             
             {formType === "personal" ? (
               // Personal Form
@@ -123,6 +149,7 @@ export default function Directory() {
                     <label className="text-sm text-cyan-300 tracking-wider font-semibold ml-1">FIRST NAME</label>
                     <input 
                       required
+                      name="firstName"
                       type="text" 
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-cyan-400 focus:bg-white/10 transition-all text-white placeholder:text-white/20"
                       placeholder="Enter your first name"
@@ -132,6 +159,7 @@ export default function Directory() {
                     <label className="text-sm text-cyan-300 tracking-wider font-semibold ml-1">LAST NAME</label>
                     <input 
                       required
+                      name="lastName"
                       type="text" 
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-cyan-400 focus:bg-white/10 transition-all text-white placeholder:text-white/20"
                       placeholder="Enter your last name"
@@ -142,6 +170,7 @@ export default function Directory() {
                   <label className="text-sm text-cyan-300 tracking-wider font-semibold ml-1">PREFERRED EMAIL</label>
                   <input 
                     required
+                    name="email"
                     type="email" 
                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-cyan-400 focus:bg-white/10 transition-all text-white placeholder:text-white/20"
                     placeholder="name@example.com"
@@ -155,6 +184,7 @@ export default function Directory() {
                   <label className="text-sm text-purple-300 tracking-wider font-semibold ml-1">COMPANY NAME</label>
                   <input 
                     required
+                    name="companyName"
                     type="text" 
                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-purple-400 focus:bg-white/10 transition-all text-white placeholder:text-white/20"
                     placeholder="Enter company name"
@@ -165,6 +195,7 @@ export default function Directory() {
                   <label className="text-sm text-purple-300 tracking-wider font-semibold ml-1">STREET ADDRESS 1</label>
                   <input 
                     required
+                    name="streetAddress1"
                     type="text" 
                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-purple-400 focus:bg-white/10 transition-all text-white placeholder:text-white/20"
                     placeholder="123 Business Rd"
@@ -174,6 +205,7 @@ export default function Directory() {
                 <div className="space-y-2">
                   <label className="text-sm text-purple-300 tracking-wider font-semibold ml-1">STREET ADDRESS 2</label>
                   <input 
+                    name="streetAddress2"
                     type="text" 
                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-purple-400 focus:bg-white/10 transition-all text-white placeholder:text-white/20"
                     placeholder="Suite, Unit, Floor (Optional)"
@@ -185,6 +217,7 @@ export default function Directory() {
                     <label className="text-sm text-purple-300 tracking-wider font-semibold ml-1">CITY</label>
                     <input 
                       required
+                      name="city"
                       type="text" 
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-purple-400 focus:bg-white/10 transition-all text-white placeholder:text-white/20"
                       placeholder="City"
@@ -194,6 +227,7 @@ export default function Directory() {
                     <label className="text-sm text-purple-300 tracking-wider font-semibold ml-1">STATE</label>
                     <input 
                       required
+                      name="state"
                       type="text" 
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-purple-400 focus:bg-white/10 transition-all text-white placeholder:text-white/20"
                       placeholder="State"
@@ -203,6 +237,7 @@ export default function Directory() {
                     <label className="text-sm text-purple-300 tracking-wider font-semibold ml-1">ZIP CODE</label>
                     <input 
                       required
+                      name="zipCode"
                       type="text" 
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-purple-400 focus:bg-white/10 transition-all text-white placeholder:text-white/20"
                       placeholder="Zip Code"
@@ -214,6 +249,7 @@ export default function Directory() {
                   <label className="text-sm text-purple-300 tracking-wider font-semibold ml-1">BUSINESS SUMMARY</label>
                   <textarea 
                     required
+                    name="description"
                     rows={4}
                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-purple-400 focus:bg-white/10 transition-all text-white placeholder:text-white/20 resize-none"
                     placeholder="What do you offer? Any special instructions?"
