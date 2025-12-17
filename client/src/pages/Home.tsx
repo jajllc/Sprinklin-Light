@@ -41,16 +41,16 @@ export default function Home() {
         <div className="space-y-8 mt-8 lg:mt-12 animate-in slide-in-from-left duration-1000">
           <div className="text-lg md:text-xl leading-relaxed text-gray-200 font-light max-w-xl">
             <p className="mb-6">
-              "Within everyone is a desire to <span className="font-bold text-white">GO BE CHANGE</span> within the world around them. 
+              Within everyone is a desire to <span className="font-bold text-white">GO BE CHANGE</span> within the world around them. 
               Most just don't have the time, money, or know how...
             </p>
             
             <div className="pl-6 border-l-2 border-blue-500/50 space-y-2 py-2">
-              <p>We are GLOBE <b>CHANGE</b>RS</p>
-              <p>ONE commUNITY</p>
-              <p>UNITED</p>
-              <p>Standing Together</p>
-              <p>SPRINKLIN LIGHT & JESUS</p>
+              <p>We are GlO<span className="font-bold text-white">BE CHANGE</span>RS</p>
+              <p><span className="font-bold text-white">ONE</span> comm<span className="font-bold text-white">UNITY</span></p>
+              <p><span className="font-bold text-white">UNITED</span></p>
+              <p><span className="font-bold text-white">Standing Together</span></p>
+              <p><span className="font-bold text-white">SPRINKLIN LIGHT & JESUS</span></p>
               <p>Within the hurting world around us.</p>
             </div>
 
