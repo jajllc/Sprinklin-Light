@@ -80,7 +80,7 @@ export default function SmileBox() {
                   <strong className="text-pink-300">Founded February 2025 by 8-year-old Zoei.</strong> It all began when the GLOBE CHANGERS KIDZ delivered cookies & goodies to local community heroes and nursing homes in Fishers, Indiana.
                 </p>
                 <p>
-                  During that time, Zoei Richter had a big idea — what if we could create <span className="text-white font-medium italic">SMILE’S-in-a-Box experiences</span>, and give them out <strong className="text-cyan-300">JUST BECAUSE!</strong> Not for a birthday or holiday but for no reason whatsoever!
+                  During that time, Zoei Richter had a big idea — what if we could create <span className="text-white font-medium italic">SMILE’S-in-a-Box experience</span>, and give them out <strong className="text-cyan-300">JUST BECAUSE!</strong> Not for a birthday or holiday but for no reason whatsoever!
                 </p>
                 <p>
                   Sparking SMILES, JUST BECAUSE! Just like we can SMILE everyday because of JESUS! That simple truth inspired the birth of Operation SMILE BOX.
