@@ -145,10 +145,13 @@ export function GlobeMenu() {
                 {/* Button 7 Label */}
                 {btnNum === 7 && (
                   <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-64 text-center pointer-events-none z-30">
-                    <span className="text-green-400 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(74,222,128,0.8)] uppercase whitespace-nowrap">
-                      OPERATION PROPAGATING SMILES
+                    <span className="text-orange-500 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(249,115,22,0.8)] uppercase block">
+                      OPERATION
                     </span>
-                    <div className="w-[1px] h-4 bg-green-500/50 mx-auto mt-1" />
+                    <span className="text-orange-500 font-bold text-[10px] md:text-xs tracking-[0.2em] drop-shadow-[0_0_8px_rgba(249,115,22,0.8)] uppercase block">
+                      PROPAGATING SMILES
+                    </span>
+                    <div className="w-[1px] h-4 bg-orange-500/50 mx-auto mt-1" />
                   </div>
                 )}
 
