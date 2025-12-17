@@ -15,21 +15,21 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/80" />
 
         {/* Banner Text Content */}
-        <div className="absolute top-[8%] left-0 right-0 flex flex-col items-center z-10 w-full px-4">
-          <h2 className="tracking-[0.2em] text-white drop-shadow-lg text-center mb-2 w-full text-[30px] font-medium" style={{ fontSize: "clamp(2rem, 8vw, 9rem)" }}>
+        <div className="absolute top-[10%] left-0 right-0 flex flex-col items-center z-10 w-full px-4 sm:px-6">
+          <h2 className="tracking-[0.2em] text-white drop-shadow-lg text-center mb-3 w-full font-medium leading-tight max-w-5xl mx-auto" style={{ fontSize: "clamp(1.5rem, 6vw, 4rem)" }}>
             SPRINKLIN' LIGHT
           </h2>
-          <h2 className="font-light tracking-[0.5em] text-blue-100/80 drop-shadow-md text-center leading-tight w-full" style={{ fontSize: "clamp(1rem, 4vw, 5rem)" }}>
+          <h2 className="font-light tracking-[0.5em] text-blue-100/80 drop-shadow-md text-center leading-tight w-full max-w-5xl mx-auto" style={{ fontSize: "clamp(0.875rem, 3.5vw, 2.5rem)" }}>
             WORLDWIDE
           </h2>
         </div>
 
         {/* 75% Down Text */}
-        <div className="absolute top-[75%] left-0 right-0 text-center z-20 w-full px-4">
-          <p className="font-playfair italic text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] leading-tight" style={{ fontSize: "clamp(1.5rem, 4vw, 4rem)" }}>
+        <div className="absolute top-[65%] left-0 right-0 text-center z-20 w-full px-4 sm:px-6">
+          <p className="font-playfair italic text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] leading-relaxed max-w-4xl mx-auto" style={{ fontSize: "clamp(1rem, 3.5vw, 2.5rem)" }}>
             Spread Kindness
           </p>
-          <p className="font-montserrat font-light tracking-widest text-blue-200 mt-1 uppercase leading-tight" style={{ fontSize: "clamp(0.8rem, 2vw, 2rem)" }}>
+          <p className="font-montserrat font-light tracking-widest text-blue-200 mt-2 uppercase leading-relaxed max-w-4xl mx-auto" style={{ fontSize: "clamp(0.625rem, 1.5vw, 1.25rem)" }}>
             Everywhere
           </p>
         </div>
