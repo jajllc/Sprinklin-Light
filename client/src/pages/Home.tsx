@@ -9,7 +9,7 @@ export default function Home() {
       <div className="relative h-[60vh] w-full bg-black overflow-hidden border-b border-white/10">
         {/* Background Image */}
         <div 
-          className="absolute inset-0 bg-cover bg-center opacity-60"
+          className="absolute inset-0 bg-cover bg-center opacity-85"
           style={{ backgroundImage: `url(${bannerImage})` }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/80" />
