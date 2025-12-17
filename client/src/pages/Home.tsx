@@ -34,12 +34,16 @@ export default function Home() {
           </p>
         </div>
       </div>
+      {/* Quote Monitor Section - Below Banner */}
+      <div className="relative w-full bg-black py-12 flex justify-center animate-in fade-in slide-in-from-top duration-1000">
+        <QuoteMonitor />
+      </div>
       {/* Main Content Area */}
-      <div className="relative w-full max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+      <div className="relative w-full max-w-7xl mx-auto px-4 py-12">
         
-        {/* Left Side: Manifesto Text */}
-        <div className="space-y-8 mt-8 lg:mt-12 animate-in slide-in-from-left duration-1000">
-          <div className="text-lg md:text-xl leading-relaxed text-gray-200 font-light max-w-xl">
+        {/* Manifesto Text */}
+        <div className="space-y-8 animate-in slide-in-from-left duration-1000">
+          <div className="text-lg md:text-xl leading-relaxed text-gray-200 font-light max-w-2xl">
             <p className="mb-6">
               "Within everyone is a desire to <span className="font-bold text-white">GO BE CHANGE</span> within the world around them. 
               They just don't have the time, money, or know how...
@@ -52,11 +56,6 @@ export default function Home() {
               <p className="text-gray-300 italic">within the hurting world around us."</p>
             </div>
           </div>
-        </div>
-
-        {/* Right Side: Curved Monitor (Overlapping effect handled by negative margin on large screens) */}
-        <div className="relative z-30 lg:-mt-24 w-full flex justify-center lg:justify-end animate-in slide-in-from-right duration-1000 delay-300">
-          <QuoteMonitor />
         </div>
       </div>
       {/* Bottom Area: Globe & Buttons */}
